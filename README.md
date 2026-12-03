@@ -95,7 +95,6 @@ The platform combines resume analysis, career guidance, internship recommendatio
 | API Server | Uvicorn |
 | Testing | Pytest, HTTPX |
 | Version Control | Git and GitHub |
-| Development Tools | Visual Studio Code, Antigravity |
 
 ## 4. System Architecture
 
