@@ -322,18 +322,6 @@ The AI integration is intended to assist with:
 - Interview questions and feedback.
 - Document-based question answering.
 
-The resume parser also supports Regex-based extraction as a fallback when the Gemini API is not configured or available.
-
-To enable Gemini-based functionality, add your API key to `backend/.env`:
-
-```env
-GEMINI_API_KEY=your_gemini_api_key
-```
-
-Get an API key from [Google AI Studio](https://aistudio.google.com/app/apikey).
-
-**Important:** Never upload your actual API key or `.env` file to GitHub.
-
 ## 10. Database
 
 CareerNova uses SQLAlchemy for database operations.
@@ -407,6 +395,7 @@ Possible improvements include:
 
 ## Author
 Ravipati Sri Sai Deepthi
+
 **Developed as part of Infosys Springboard 7.0 – Batch 4 (AI Domain).**
 
 **GitHub Repository:**  
