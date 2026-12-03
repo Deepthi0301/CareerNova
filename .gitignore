@@ -1,0 +1,56 @@
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+*.log
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── Secrets ───────────────────────────────────────────────────────────────────
+backend/.env
+# Keep the example; never keep the real one
+!backend/.env.example
+.env
+.env.*
+!.env.example
+
+# ── Uploads (user data) ───────────────────────────────────────────────────────
+backend/uploads/resumes/
+!backend/uploads/resumes/.gitkeep
+
+# ── SQLite artefacts ──────────────────────────────────────────────────────────
+*.db
+*.sqlite
+!backend/.gitkeep
+
+# ── Node ─────────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Vite / frontend build ─────────────────────────────────────────────────────
+dist/
+.vite/
+*.local
+
+# ── OS junk ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
