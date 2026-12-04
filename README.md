@@ -157,6 +157,23 @@ CareerNova/
 │   │
 │   └── uploads/
 │       └── resumes/
+|
+├── Agile Document/
+│   └── CareerNova Agile Project Documentation.pdf
+│
+├── Screenshots CareerNova/
+│   ├── AI career mentor.png
+│   ├── Dashboard.png
+│   ├── Doc Q&A.png
+│   ├── application tracking.png
+│   ├── cv generation.png
+│   ├── flying chatbot.png
+│   ├── internship matching.png
+│   ├── interview preparation.png
+│   ├── job matching.png
+│   ├── resume parsing.png
+│   ├── skill gap analysis.png
+│   └── website.png
 │
 ├── src/
 │   ├── components/
